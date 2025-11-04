@@ -5,8 +5,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 // !!! 중요 !!!
-// target 주소를 본인의 Google Apps Script URL로 변경하세요.
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycb....../exec";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbylQAmlHdek0GkiVSVpXVKOjrfT2i2rnyWpd79vKbIma_3QPUGXcG_vXVPMijSFAXun5g/exec";
 
 app.use('/api', createProxyMiddleware({
     target: GOOGLE_SCRIPT_URL,
